@@ -1,6 +1,14 @@
 // 게시글 데이터. Markdown 원문은 articles/ 폴더에 보관합니다.
 window.ARCHIVE_POSTS = [
   {
+    "id": "barun-company-security-incident",
+    "category": "technical-writing",
+    "title": "[보안 이슈 스크랩 #1] 바른컴퍼니 해킹 사고",
+    "date": "2026-12-04",
+    "template": "barun-company-security-incident-body",
+    "url": "https://tjzln.tistory.com/4"
+  },
+  {
     "id": "ndss-2025-where-are-we-on-cyber",
     "category": "research",
     "title": "[논문 리뷰] “Where Are We On Cyber?” – A Qualitative Study On Boards’ Cybersecurity Risk Decision Making",

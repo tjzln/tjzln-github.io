@@ -53,3 +53,13 @@
 /* Leave breathing room above the footer without the former recent-post section. */
 #home-view{padding-bottom:64px}
 @media(max-width:760px){#home-view{padding-bottom:40px}}
+
+.post-body.imported-body{white-space:normal}
+.imported-body>p{margin:0 0 12px}
+.imported-body>p a{color:var(--green);text-decoration:underline}
+.link-preview{margin:16px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.link-preview a{display:flex;align-items:stretch}
+.link-preview .og-image{flex:0 0 clamp(85px,25%,180px);background-size:cover;background-position:center;min-height:120px}
+.link-preview .og-text{padding:12px 16px}
+.link-preview .og-title{font-weight:650}
+.link-preview .og-desc,.link-preview .og-host{font-size:13px;color:var(--muted)}

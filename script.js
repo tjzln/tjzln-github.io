@@ -173,8 +173,11 @@
       $('post-meta').textContent = c.name + (post.date ? ' · ' + post.date : '');
       $('post-title').textContent = post.title;
       $('post-summary').textContent = post.summary || '';
+      const template = post.template && $(post.template);
       $('post-body').classList.toggle('markdown-body',post.format === 'markdown');
-      if (post.format === 'markdown') markdown($('post-body'),post.body || '');
+      $('post-body').classList.toggle('imported-body',template instanceof HTMLTemplateElement);
+      if (template instanceof HTMLTemplateElement) $('post-body').replaceChildren(template.content.cloneNode(true));
+      else if (post.format === 'markdown') markdown($('post-body'),post.body || '');
       else $('post-body').textContent = post.body || '';
       $('post-source').hidden = true;
       try {
