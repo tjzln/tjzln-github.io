@@ -1,6 +1,14 @@
 // 게시글 데이터. Markdown 원문은 articles/ 폴더에 보관합니다.
 window.ARCHIVE_POSTS = [
   {
+    "id": "prosecution-welfare-site-data-breach",
+    "category": "technical-writing",
+    "title": "[보안 이슈 스크랩 #2] 공소청 복지 사이트",
+    "date": "2026-12-06",
+    "template": "prosecution-welfare-site-data-breach-body",
+    "url": "https://tjzln.tistory.com/5"
+  },
+  {
     "id": "barun-company-security-incident",
     "category": "technical-writing",
     "title": "[보안 이슈 스크랩 #1] 바른컴퍼니 해킹 사고",
