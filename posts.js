@@ -1,6 +1,14 @@
 // 게시글 데이터. Markdown 원문은 articles/ 폴더에 보관합니다.
 window.ARCHIVE_POSTS = [
   {
+    "id": "nightspire-hospital-ransomware",
+    "category": "technical-writing",
+    "title": "[보안 이슈 스크랩 #3] 병원 대상 나이트스파이어",
+    "date": "2026-12-08",
+    "template": "nightspire-hospital-ransomware-body",
+    "url": "https://tjzln.tistory.com/6"
+  },
+  {
     "id": "prosecution-welfare-site-data-breach",
     "category": "technical-writing",
     "title": "[보안 이슈 스크랩 #2] 공소청 복지 사이트",
