@@ -1,6 +1,14 @@
 // 게시글 데이터. Markdown 원문은 articles/ 폴더에 보관합니다.
 window.ARCHIVE_POSTS = [
   {
+    "id": "soop-data-breach",
+    "category": "technical-writing",
+    "title": "[보안 이슈 스크랩 #4] SOOP 해킹",
+    "date": "2026-12-09",
+    "template": "soop-data-breach-body",
+    "url": "https://tjzln.tistory.com/7"
+  },
+  {
     "id": "nightspire-hospital-ransomware",
     "category": "technical-writing",
     "title": "[보안 이슈 스크랩 #3] 병원 대상 나이트스파이어",
