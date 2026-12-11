@@ -1,6 +1,14 @@
 // 게시글 데이터. Markdown 원문은 articles/ 폴더에 보관합니다.
 window.ARCHIVE_POSTS = [
   {
+    "id": "kia-shop-data-breach",
+    "category": "technical-writing",
+    "title": "[보안 이슈 스크랩 #5] 기아샵",
+    "date": "2026-12-11",
+    "template": "kia-shop-data-breach-body",
+    "url": "https://tjzln.tistory.com/8"
+  },
+  {
     "id": "soop-data-breach",
     "category": "technical-writing",
     "title": "[보안 이슈 스크랩 #4] SOOP 해킹",
